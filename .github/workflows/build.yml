@@ -81,10 +81,13 @@ jobs:
           sdkmanager --version
           ls "$ANDROID_HOME/ndk"
 
+      
       - name: Install Python for Android
         run: |
           python -m pip install --upgrade pip setuptools wheel
-          pip install python-for-android
+          python -m pip install Cython==0.29.36
+          python -m pip install python-for-android
+
 
       - name: Prepare MeCraft source
         run: |
