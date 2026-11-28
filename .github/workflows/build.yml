@@ -1,0 +1,27 @@
+
+name: Build MeCraft APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Check project files
+        run: |
+          ls -la
+          test -f mecraft.py
+
+      - name: Build APK
+        run: |
+          echo "Source file found. Android packaging setup is next."
