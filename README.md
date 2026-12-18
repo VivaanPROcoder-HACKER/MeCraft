@@ -1,2 +1,2 @@
 # MeCraft 
-If anyone want it can take my code and convert into another program language
+This is a standard minecraft based game. No textures copied 
